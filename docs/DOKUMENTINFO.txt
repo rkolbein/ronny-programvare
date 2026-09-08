@@ -1,0 +1,5 @@
+KlasseRegister brukerveiledning
+
+Filnavn: KlasseRegister-Brukerveiledning.pdf
+Filstørrelse: 81033 byte
+SHA-256: 4e46eaae80a4821c610cd38e0a54be9cc035ada8fac875de231eddf5604dda37
