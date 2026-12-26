@@ -14,6 +14,10 @@
     .welcome-card p{font-size:17px;line-height:1.8;color:#53657a;margin:14px auto 26px;max-width:530px}
     .welcome-card .btn,.contact-section .btn{min-height:44px}.contact-section p{overflow-wrap:anywhere}
     a:focus-visible,button:focus-visible{outline:3px solid #e59b25;outline-offset:4px}
+
+    .install-section{padding:0 24px 64px;scroll-margin-top:96px}.install-card{max-width:1080px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;background:white;border:1px solid var(--line);border-radius:22px;padding:clamp(24px,4vw,44px);box-shadow:var(--shadow)}
+    .install-card h2{font-size:30px;line-height:1.25;margin:16px 0}.install-card h3{font-size:22px;margin:0 0 18px}.install-card p,.install-card li{font-size:16px;line-height:1.75;color:#435c73}.install-card ol{padding-left:22px;margin:0}.install-card li+li{margin-top:12px}.install-card .btn{min-height:46px;font-size:15px;white-space:normal;text-align:center}
+    .access-label{display:inline-block;padding:7px 11px;background:#fff1d6;color:#78500c;border-radius:8px;font-size:14px;font-weight:700}.install-card .install-small{font-size:14px}.install-note{padding:14px;background:#edf5fc;border-radius:12px}.install-guide{border-left:1px solid var(--line);padding-left:32px}@media(max-width:800px){.install-card{grid-template-columns:minmax(0,1fr);gap:24px}.install-guide{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}.install-section{padding:0 18px 40px}}
   </style>
   <script defer src="assets/app.js"></script>
 </head>
@@ -21,11 +25,17 @@
 <header class="site-header">
   <a class="brand" href="#topp" aria-label="Ronny Programvare – hjem"><span class="logo-mark">R</span><span><strong>Ronny Programvare</strong><small>Velkommen</small></span></a>
   <button class="menu-btn" aria-expanded="false" aria-label="Åpne meny">☰</button>
-  <nav aria-label="Hovedmeny"><a class="active" href="#topp">Hjem</a><a href="#kontakt">Kontakt</a></nav>
+  <nav aria-label="Hovedmeny"><a class="active" href="#topp">Hjem</a><a href="#nettapp">Nettapp</a><a href="#kontakt">Kontakt</a></nav>
 </header>
 <main id="topp">
   <section class="welcome" aria-labelledby="welcome-title">
     <div class="welcome-card"><span class="logo-mark" aria-hidden="true">R</span><span class="eyebrow">RONNY PROGRAMVARE</span><h1 id="welcome-title">Nettsiden oppdateres</h1><p>Velkommen til Ronny Programvare. Her kommer mer informasjon etter hvert.</p><a class="btn primary" href="#kontakt">Ta kontakt</a></div>
+  </section>
+  <section id="nettapp" class="install-section" aria-labelledby="install-title">
+    <div class="install-card">
+      <div><span class="access-label">Privat nettapp</span><h2 id="install-title">KlasseRegister Nett 1.0</h2><p>Åpne programmet på PC, nettbrett eller telefon. Du trenger ingen ZIP-fil eller Play-butikk.</p><a class="btn primary" href="https://klasseregister-nett-ronny.guidingbramble65.chatgpt.site/" target="_blank" rel="noopener noreferrer" aria-describedby="access-note">Åpne KlasseRegister Nett</a><p class="install-small">Åpnes i en ny fane. Knappen åpner programmet; du bekrefter selv installasjonen i nettleseren.</p><p class="install-note" id="access-note"><strong>Krever tilgang:</strong> Nettutgaven er fortsatt privat. Logg inn med ChatGPT-kontoen som har tilgang. Lenken gir ikke andre tilgang.</p></div>
+      <div class="install-guide"><h3>Slik får du et ikon på enheten</h3><ol><li>Åpne denne nettsiden i <strong>Chrome på Android</strong>, og trykk på «Åpne KlasseRegister Nett».</li><li>Logg inn og vent til selve programmet vises.</li><li>Trykk på <strong>⋮</strong> i Chrome. Velg <strong>Installer app</strong>, <strong>Installer og opprett snarvei</strong> eller <strong>Legg til på startskjermen</strong>, hvis valget tilbys.</li><li>Bekreft installasjonen og åpne deretter programmet fra ikonet.</li></ol><p class="install-small">Valgene varierer mellom nettlesere. Hvis bare en snarvei tilbys, kan den åpne programmet i nettleseren. På iPhone/iPad kan du bruke Safari og valget Del → Legg til på Hjem-skjerm når det tilbys.</p><p class="install-note"><strong>Ta vare på arbeidet:</strong> Registeret lagres på denne enheten og synkroniseres ikke automatisk. Ta XML-kopi eller full sikkerhetskopi jevnlig. Før bruk uten nett: vent til Innstillinger i programmet viser at frakoblet bruk er klargjort.</p></div>
+    </div>
   </section>
   <section id="kontakt" class="contact-section" aria-labelledby="contact-title">
     <div><span class="eyebrow">KONTAKT</span><h2 id="contact-title">Ta gjerne kontakt</h2><p>ronnykolbeinsvik@gmail.com</p></div>
